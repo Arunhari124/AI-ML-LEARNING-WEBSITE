@@ -1,0 +1,163 @@
+Create a modern, responsive educational website called "AI Learning Hub".
+
+Purpose:
+A beginner-to-advanced learning platform that teaches everything from Python programming to Advanced Artificial Intelligence and Machine Learning in a simple, structured, and beginner-friendly way.
+
+Design Requirements:
+- Modern UI with dark/light mode toggle
+- Attractive hero section with animations
+- Fully responsive for mobile, tablet, and desktop
+- Clean and professional design
+- Progress tracking system
+- Interactive learning dashboard
+- Beautiful cards and smooth transitions
+
+Pages:
+
+1. Home Page
+- Hero section with "Learn Python to Advanced AI/ML"
+- Call-to-action buttons
+- Learning roadmap visualization
+- Student testimonials
+- Course categories
+- Statistics section
+
+2. Learning Roadmap Page
+Display learning path:
+
+Python Basics
+↓
+Python Intermediate
+↓
+Object-Oriented Programming
+↓
+Data Structures & Algorithms
+↓
+Git & GitHub
+↓
+SQL Databases
+↓
+NumPy
+↓
+Pandas
+↓
+Matplotlib
+↓
+Seaborn
+↓
+Statistics for Data Science
+↓
+Machine Learning Fundamentals
+↓
+Scikit-Learn
+↓
+Machine Learning Projects
+↓
+Deep Learning
+↓
+Neural Networks
+↓
+PyTorch
+↓
+TensorFlow
+↓
+Computer Vision
+↓
+OpenCV
+↓
+Natural Language Processing (NLP)
+↓
+LLMs & Generative AI
+↓
+RAG Systems
+↓
+AI Agents
+↓
+MLOps
+↓
+Deployment & Production AI
+
+3. Course Page
+For every topic include:
+- Overview
+- Learning objectives
+- Theory notes
+- Interactive examples
+- Practice exercises
+- Quizzes
+- Assignments
+- Mini projects
+- Recommended resources
+
+4. Dashboard
+- User profile
+- Progress percentage
+- Completed courses
+- Streak counter
+- Achievement badges
+- Learning analytics
+
+5. Project Hub
+Projects categorized by level:
+
+Beginner:
+- Calculator
+- To-Do App
+- Password Generator
+- Login System
+
+Intermediate:
+- Expense Tracker
+- Weather App
+- Chat Application
+- Student Management System
+
+Advanced:
+- Recommendation System
+- Image Classifier
+- AI Chatbot
+- Sentiment Analyzer
+- Face Recognition System
+
+Expert:
+- RAG Chatbot
+- AI Agent
+- Virtual Try-On System
+- Resume Analyzer
+- Custom LLM Assistant
+
+6. Quiz System
+- MCQ quizzes
+- Coding challenges
+- Instant feedback
+- Score tracking
+- Leaderboard
+
+7. Resources Page
+- Books
+- Documentation
+- YouTube tutorials
+- Research papers
+- Cheat sheets
+
+Features:
+- Search functionality
+- Course filtering
+- Bookmark lessons
+- Notes section
+- Dark mode
+- Downloadable certificates
+- Interactive code editor
+- Progress saving using local storage
+- User authentication UI
+- Responsive navigation bar
+
+Technology:
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap or Tailwind CSS
+- Chart.js for analytics
+- Local Storage for progress tracking
+
+Generate complete production-ready code with modern styling, animations, icons, and realistic sample content for all sections.
